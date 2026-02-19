@@ -28,15 +28,6 @@
 | **Diğer** | url_launcher, share_plus, webview_flutter, printing/pdf, flutter_dotenv |
 | **AI** | OpenAI (GPT-4 Vision, chat); görsel analiz, kombin/stil motorları |
 
----
-
-## 📊 GitHub istatistikleri
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MertYILMAZ&show_icons=true&theme=default&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MertYILMAZ&layout=compact&theme=default&hide_border=true)
-
----
 
 ## 📫 İletişim
 
